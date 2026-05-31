@@ -1,0 +1,108 @@
+# =========================
+# Maven
+# =========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# Maven Wrapper should usually stay in Git
+!.mvn/wrapper/maven-wrapper.jar
+!mvnw
+!mvnw.cmd
+
+# =========================
+# Java
+# =========================
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.nar
+
+# =========================
+# Spring Boot
+# =========================
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Local configs with secrets
+.env
+.env.*
+application-local.yml
+application-local.yaml
+application-dev-local.yml
+application-dev-local.yaml
+application-prod.yml
+application-prod.yaml
+
+# Do NOT ignore main configs if they are part of the task
+!src/main/resources/application.yml
+!src/test/resources/application-test.yml
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+out/
+
+# =========================
+# Eclipse / STS
+# =========================
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Docker / local runtime
+# =========================
+docker-compose.override.yml
+*.tmp
+tmp/
+
+# =========================
+# Test reports / coverage
+# =========================
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+coverage/
+
+# =========================
+# PostgreSQL / local data
+# =========================
+pgdata/
+postgres-data/
+data/postgres/
+
+# =========================
+# Keycloak local runtime data
+# =========================
+keycloak/data/
+keycloak/tmp/
+
+# Keep realm export in Git
+!keycloak/realm-export.json
