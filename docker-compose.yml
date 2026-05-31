@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: reminder-postgres
+    environment:
+      POSTGRES_DB: reminder
+      POSTGRES_USER: reminder
+      POSTGRES_PASSWORD: reminder
+    ports:
+      - "5432:5432"
+    volumes:
+      - reminder_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U reminder -d reminder"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.2
+    container_name: reminder-keycloak
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+      KC_HTTP_PORT: 8080
+      KC_HOSTNAME: localhost
+      KC_HOSTNAME_PORT: 8081
+      KC_HOSTNAME_STRICT: "false"
+      KC_HOSTNAME_STRICT_HTTPS: "false"
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./keycloak/realm-export.json:/opt/keycloak/data/import/realm-export.json:ro
+
+  app:
+    build: .
+    container_name: reminder-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+      keycloak:
+        condition: service_started
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/reminder
+      SPRING_DATASOURCE_USERNAME: reminder
+      SPRING_DATASOURCE_PASSWORD: reminder
+      OAUTH2_ISSUER_URI: http://localhost:8081/realms/reminder
+      OAUTH2_JWK_SET_URI: http://keycloak:8080/realms/reminder/protocol/openid-connect/certs
+      MAIL_HOST: mailhog
+      MAIL_PORT: 1025
+      TELEGRAM_BOT_TOKEN: change-me
+      APP_BASE_URL: http://localhost:8080
+    ports:
+      - "8080:8080"
+
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    container_name: reminder-mailhog
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+volumes:
+  reminder_pg_data:

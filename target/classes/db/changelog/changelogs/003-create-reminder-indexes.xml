@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="003-create-indexes" author="anton">
+        <preConditions onFail="MARK_RAN">
+            <not>
+                <indexExists tableName="reminders" indexName="idx_reminders_user_remind"/>
+            </not>
+        </preConditions>
+        <createIndex tableName="reminders" indexName="idx_reminders_user_remind">
+            <column name="user_id"/>
+            <column name="remind"/>
+        </createIndex>
+
+        <createIndex tableName="reminders" indexName="idx_reminders_user_title">
+            <column name="user_id"/>
+            <column name="title"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog>

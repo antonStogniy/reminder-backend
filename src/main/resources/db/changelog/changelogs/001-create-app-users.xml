@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="001-create-users" author="anton">
+        <preConditions onFail="MARK_RAN">
+            <not>
+                <tableExists tableName="app_users"/>
+            </not>
+        </preConditions>
+        <createTable tableName="app_users">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" primaryKeyName="pk_app_users" nullable="false"/>
+            </column>
+            <column name="oauth2_subject" type="varchar(255)">
+                <constraints nullable="false" unique="true" uniqueConstraintName="uk_app_users_oauth2_subject"/>
+            </column>
+            <column name="email" type="varchar(320)">
+                <constraints nullable="true"/>
+            </column>
+            <column name="telegram_chat_id" type="varchar(128)">
+                <constraints nullable="true"/>
+            </column>
+            <column name="created_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+                <constraints nullable="false"/>
+            </column>
+            <column name="updated_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>

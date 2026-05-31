@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ab93ae7a-2d41-4d85-a66f-368cffdbd355" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keycloak/realm-export.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/ReminderApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/config/AppProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/controller/ProfileController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/controller/ReminderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/domain/AppUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/domain/Reminder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/CreateReminderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/PageResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/ProfileRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/ProfileResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/ReminderResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/dto/UpdateReminderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/exception/NotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/job/ReminderNotificationJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/notification/EmailNotificationChannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/notification/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/notification/ReminderNotificationChannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/notification/TelegramNotificationChannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/repository/AppUserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/repository/ReminderQueryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/repository/ReminderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/service/CurrentUserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/service/ProfileService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/service/ReminderSchedulerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/reminder/service/ReminderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/changelog/changelog-master.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/changelog/changelogs/001-create-app-users.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/changelog/changelogs/002-create-reminders.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/changelog/changelogs/003-create-reminder-indexes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/reminder/ReminderControllerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/ReminderApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/config/AppProperties$Telegram.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/config/AppProperties.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/config/SecurityConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/controller/ProfileController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/controller/ReminderController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/domain/AppUser.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/domain/Reminder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/CreateReminderRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/ErrorResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/PageResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/ProfileRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/ProfileResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/ReminderResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/dto/UpdateReminderRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/exception/GlobalExceptionHandler.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/exception/NotFoundException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/job/ReminderNotificationJob.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/notification/EmailNotificationChannel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/notification/NotificationService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/notification/ReminderNotificationChannel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/notification/TelegramNotificationChannel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/repository/AppUserRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/repository/ReminderQueryRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/repository/ReminderRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/service/CurrentUserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/service/ProfileService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/service/ReminderSchedulerService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/reminder/service/ReminderService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/changelog/changelog-master.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/changelog/changelogs/001-create-app-users.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/changelog/changelogs/002-create-reminders.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/db/changelog/changelogs/003-create-reminder-indexes.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3Dnx74jAuC7jjUZ9Y5PO2oDwywN" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.ReminderControllerIT.executor": "Run",
+    "JUnit.ReminderControllerTest.executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.ReminderApplication.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Anton/Downloads/reminder-backend-maven/reminder-backend/src/main/java/com/example/reminder/repository",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Anton\Downloads\reminder-backend-maven\reminder-backend\src\main\resources" />
+      <recent name="C:\Users\Anton\Downloads\reminder-backend-maven\reminder-backend\src\test\java\com\example\reminder" />
+      <recent name="C:\Users\Anton\Downloads\reminder-backend-maven\reminder-backend\src\test\resources" />
+      <recent name="C:\Users\Anton\Downloads\reminder-backend-maven\reminder-backend" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.ReminderControllerTest">
+    <configuration name="ReminderControllerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="reminder-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.reminder.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.reminder" />
+      <option name="MAIN_CLASS_NAME" value="com.example.reminder.ReminderControllerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ReminderControllerTest.fullReminderFlowShouldWorkOnlyForAuthenticatedUser" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="reminder-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.reminder.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.reminder" />
+      <option name="MAIN_CLASS_NAME" value="com.example.reminder.ReminderControllerTest" />
+      <option name="METHOD_NAME" value="fullReminderFlowShouldWorkOnlyForAuthenticatedUser" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ReminderApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="reminder-backend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.reminder.ReminderApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.reminder.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ReminderControllerTest" />
+        <item itemvalue="JUnit.ReminderControllerTest.fullReminderFlowShouldWorkOnlyForAuthenticatedUser" />
+        <item itemvalue="Spring Boot.ReminderApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-b114ca120d71-intellij.indexing.shared.core-IU-242.21829.142" />
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-IU-242.21829.142" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ab93ae7a-2d41-4d85-a66f-368cffdbd355" name="Changes" comment="" />
+      <created>1778931464435</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778931464435</updated>
+      <workItem from="1778931465571" duration="3746000" />
+      <workItem from="1779019447551" duration="1828000" />
+      <workItem from="1779563125480" duration="706000" />
+      <workItem from="1780220841418" duration="1548000" />
+      <workItem from="1780223084016" duration="1222000" />
+      <workItem from="1780224458059" duration="854000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
